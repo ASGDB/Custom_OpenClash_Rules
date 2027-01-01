@@ -57,7 +57,6 @@ payload:
   - DOMAIN-SUFFIX,emby.sl.al
   - DOMAIN-SUFFIX,emby.dnscf.dpdns.org
   - DOMAIN-SUFFIX,emby.gousen.cc.cd
-  - DOMAIN-SUFFIX,zzm.li
   - DOMAIN-SUFFIX,mooguu.top
   - DOMAIN-SUFFIX,hgemby.qzz.io
   - DOMAIN-SUFFIX,n150.asia
@@ -92,7 +91,6 @@ payload:
   - DOMAIN-SUFFIX,chilledmelon.com
   - DOMAIN-SUFFIX,syemby.com
   - DOMAIN-SUFFIX,stieff.uk
-  - DOMAIN-SUFFIX,ftp2.eu.org
   - DOMAIN-SUFFIX,yykx.top
   - DOMAIN-SUFFIX,u1.029xxj.com
   - DOMAIN-SUFFIX,emby.dijia.de
@@ -109,7 +107,6 @@ payload:
   - DOMAIN-SUFFIX,111449.xyz
   - DOMAIN-SUFFIX,ltx.niubi.us.kg
   - DOMAIN-SUFFIX,emby.shufu.club
-  - DOMAIN-SUFFIX,vipdc.covh.eu.org
   - DOMAIN-SUFFIX,imetyou.top
   - DOMAIN-SUFFIX,montahd.com
   - DOMAIN-SUFFIX,yuchu.tv
